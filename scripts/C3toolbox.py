@@ -1043,7 +1043,7 @@ def cleanup_notes(instrument, grid, level, selected):
         note = array_validobjects[x]
         duration = note[4][0]
         new_length = 8
-        if (selected and mbt(int(note[1]))[0] >= first_measure and mbt(int(note[1]))[0] <= last_measure) or selected == 0:
+        if (selected and mbt(int(note[1][0]))[0] >= first_measure and mbt(int(note[1][0]))[0] <= last_measure) or selected == 0:
             if duration < division:
                 if x+1 == len(array_validobjects):
                     new_length = correct_tqn/4
