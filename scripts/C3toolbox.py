@@ -894,7 +894,7 @@ def prep_tracks():
             tracks_array["PART REAL_BASS"] = i  
         elif "PART REAL_BASS_22" == trackname:
             tracks_array["PART REAL_BASS_22"] = i
-        elif "PART RHYTHM" or "RHYTHM" == trackname:
+        elif "PART RHYTHM" == trackname or "RHYTHM" == trackname:
             tracks_array["PART RHYTHM"] = i
         elif "PART GUITAR COOP" == trackname:
             tracks_array["PART GUITAR COOP"] = i          
