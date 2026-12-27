@@ -18,6 +18,8 @@ CAT_LABEL = "Remove illegal punctuation"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Remove punctuation from lyrics for RB"
+
 def execute(sel):
     global instrument_var
     global form

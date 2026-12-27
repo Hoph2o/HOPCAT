@@ -20,6 +20,8 @@ CAT_LABEL = "Trim phrase markers"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Quantize vocal phrase notes"
+
 def execute():
     global instrument_var
     global grid_var

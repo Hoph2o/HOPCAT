@@ -11,9 +11,11 @@ global instrument_var
 global what_var
 global form
 
-CAT_LABEL = "Leave single snare hits"
+CAT_LABEL = "Single snare hits"
 CAT_CATEGORY = "5-Lane / Drums"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Remove any notes paired with snares"
 
 def execute(selected):
     global level_var

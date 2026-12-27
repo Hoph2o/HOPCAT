@@ -14,6 +14,8 @@ CAT_LABEL = "Unflip disco beats"
 CAT_CATEGORY = "5-Lane / Drums"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Unflip drum notes from disco beats"
+
 def execute(selected):
     global level_var
     global instrument_var

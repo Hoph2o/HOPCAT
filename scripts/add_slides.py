@@ -18,6 +18,8 @@ CAT_LABEL = "Add slides"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Add slide text events to Vocals"
+
 def execute(sel):
     global instrument_var
     global form

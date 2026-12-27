@@ -16,9 +16,11 @@ global sameChkvar
 global sparseChkvar
 global grid_var
 
-CAT_LABEL = "Fix text events"
+CAT_LABEL = "Fix text/lyric events"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Fixes text events or lyric events"
 
 def execute():
     global instrument_var

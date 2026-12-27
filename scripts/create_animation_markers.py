@@ -15,6 +15,8 @@ CAT_LABEL = "Create animation events"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Tool to create animation text events"
+
 def execute():
     global form
     instrument = str(instrument_var.get())

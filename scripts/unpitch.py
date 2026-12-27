@@ -19,6 +19,8 @@ CAT_LABEL = "Change notes to non-pitched"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Change vocal notes to non-pitched notes"
+
 def execute(sel):
     global instrument_var
     global expression_var

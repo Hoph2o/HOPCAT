@@ -11,9 +11,11 @@ global instrument_var
 global expression_var
 global form
 
-CAT_LABEL = "Clean up note lengths"
+CAT_LABEL = "Clean up notes"
 CAT_CATEGORY = "5-Lane / Drums"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Automatically clean up note lengths"
 
 def execute(selected):
     global level_var

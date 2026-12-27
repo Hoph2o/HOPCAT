@@ -42,6 +42,8 @@ CAT_LABEL = "Automatic reductions (5-lane)"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Generate lower difficulty charts automatically"
+
 def execute(selected):
     global form
     global instrument_var

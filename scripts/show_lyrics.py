@@ -19,6 +19,8 @@ CAT_LABEL = "Show lyrics"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Set lyrics to be shown (in game)"
+
 def execute(sel):
     global instrument_var
     global expression_var

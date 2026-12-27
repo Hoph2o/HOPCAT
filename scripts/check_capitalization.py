@@ -18,6 +18,8 @@ CAT_LABEL = "Check/fix capitalization"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Add overdrive phrases to Vocals"
+
 def execute(sel):
     global instrument_var
     global form

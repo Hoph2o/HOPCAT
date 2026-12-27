@@ -15,6 +15,8 @@ CAT_LABEL = "Polish notes"
 CAT_CATEGORY = "5-Lane / Drums"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Quantize notes that are slightly off grid"
+
 def execute(selected):
     global instrument_var
     global expression_var

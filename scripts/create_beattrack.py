@@ -13,6 +13,8 @@ CAT_LABEL = "Create BEAT track"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Place notes on BEAT track based on time signature"
+
 def execute(sel):
     global form
     C3toolbox.startup()

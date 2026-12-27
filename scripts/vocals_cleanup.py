@@ -29,6 +29,8 @@ CAT_LABEL = "Vocals clean up"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Automatically fix/clean up many Vocal things"
+
 def execute(selected):
     global form
     global tubespacevar

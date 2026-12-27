@@ -20,6 +20,8 @@ CAT_LABEL = "Delete empty phrases"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Delete any vocal phrases with no notes within its duration"
+
 def execute():
     global instrument_var
     global grid_var

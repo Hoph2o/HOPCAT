@@ -9,9 +9,11 @@ import tkinter
 global instrument_var
 global form
 
-CAT_LABEL = "Copy OD/Solo Markers from 5-lane"
+CAT_LABEL = "Copy OD/Solo to Pro Guitar"
 CAT_CATEGORY = "Pro"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Copy the solo/overdrive from Guitar to Pro Guitar"
 
 def execute(a):
     

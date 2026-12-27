@@ -14,9 +14,11 @@ global bendChkvar
 global sameChkvar
 global sparseChkvar
 
-CAT_LABEL = "Capitalize first lyric in phrases"
+CAT_LABEL = "Capitalize first lyric"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Add overdrive phrases to Vocals"
 
 def execute(sel):
     global instrument_var

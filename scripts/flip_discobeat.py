@@ -14,6 +14,8 @@ CAT_LABEL = "Flip disco beats"
 CAT_CATEGORY = "5-Lane / Drums"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Flip drum notes for disco beats"
+
 def execute(selected):
     global level_var
     global instrument_var

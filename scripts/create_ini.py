@@ -14,8 +14,10 @@ from tkinter import ttk
 sys.argv = ["Main"]  # normalize for REAPER launcher
 
 CAT_LABEL = "Create .ini"
-CAT_CATEGORY = "Misc"
+CAT_CATEGORY = "Tools"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Generate .ini file for Clone Hero"
 
 # --- Globals / Constants ---
 EXTSTATE_SECTION      = "SongMetaSaver"

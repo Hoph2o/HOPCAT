@@ -1,4 +1,4 @@
-# HOPCAT v0.4
+# HOPCAT v0.5
 This fork was created to further add to CAT and the work done with CAT-YARG
 
 https://github.com/abefacciazzi/CAT
@@ -10,7 +10,9 @@ Thank you to sanjay for converting CAT to python3 and fixing all my bugs :)
 # New Features
 - create_ini - A Moonscraper-esque metadate input window to generate a song.ini file directly from REAPER.
 - midi_note_selector - Based off a ReaPack script by Lokasenna. Replaces CAT function like "Reduce 2x" and "Reduce to triple hits"
+- drum_dynamics - A native way to mark ghost and accent notes
 - New UI - Complete overhaul with favorites page and QOL features
+- Descriptions added to many of the CAT functions (WIP)
 - Additional track name compatibility (see below)
 
 # Installation

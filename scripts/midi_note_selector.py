@@ -6,8 +6,10 @@ import tkinter as tk
 APP_TITLE = "MIDI Note Selector"
 
 CAT_LABEL = "MIDI Note Selector"
-CAT_CATEGORY = "Misc"
+CAT_CATEGORY = "Tools"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Take existing note selection and selects only certain notes"
 
 # -------- REAPER helpers --------
 

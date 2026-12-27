@@ -21,6 +21,8 @@ CAT_LABEL = "Add vocal OD phrases"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Add overdrive phrases to Vocals"
+
 def execute():
     global tolerance
     global instrument_var

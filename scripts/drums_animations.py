@@ -19,6 +19,8 @@ CAT_LABEL = "Create drums animations"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Generate RB drum animation notes from chart"
+
 def execute(a):
 
     global level_var

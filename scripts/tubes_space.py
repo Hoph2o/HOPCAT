@@ -18,6 +18,8 @@ CAT_LABEL = "Add space between tubes"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Add space between vocal notes"
+
 def execute(sel):
     global instrument_var
     global form

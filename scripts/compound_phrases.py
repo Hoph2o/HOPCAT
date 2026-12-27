@@ -6,6 +6,10 @@ CAT_LABEL = "Compact phrases"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Fix Harmony vocal phrases if mismatched"
+
+form = None
+
 def launch():
     C3toolbox.startup()
     C3toolbox.compact_phrases()

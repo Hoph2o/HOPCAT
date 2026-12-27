@@ -2,9 +2,13 @@ from __future__ import absolute_import
 from reaper_python import *
 import C3toolbox
 
-CAT_LABEL = "Add missing solo/OD to pro"
+CAT_LABEL = "Copy OD/Solo to Pro Keys"
 CAT_CATEGORY = "Pro"
 CAT_ORDER = 1
+
+APP_DESCRIPTION = "Copy the solo/overdrive from Keys to Pro Keys"
+
+form = None
 
 def launch():
     C3toolbox.startup()

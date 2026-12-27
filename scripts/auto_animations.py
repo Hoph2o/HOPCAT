@@ -25,6 +25,8 @@ CAT_LABEL = "Automatic animations"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Automatically generate Rock Band animations"
+
 def execute(selected):
     global beattrack_var
     global level_var

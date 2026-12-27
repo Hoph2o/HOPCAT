@@ -7,7 +7,7 @@ import tkinter as Tk
 import traceback
 sys.argv = ["Main"]
 
-APP_TITLE = "HOPCAT v0.4"
+APP_TITLE = "HOPCAT v0.5"
 
 # ======================================================================
 #                     Auto-import tools from ./scripts
@@ -213,6 +213,48 @@ try:
 except Exception:
     STAR_FILLED = "*"; STAR_EMPTY = " "
 
+class ToolTip(object):
+    def __init__(self, widget, text):
+        self.widget = widget
+        self.text = text
+        self.tip = None
+
+        widget.bind("<Enter>", self.show)
+        widget.bind("<Leave>", self.hide)
+
+    def show(self, event=None):
+        if not self.text:
+            return
+
+        if self.tip:
+            return
+
+        x = self.widget.winfo_rootx() + 10
+        y = self.widget.winfo_rooty() + self.widget.winfo_height() + 5
+
+        self.tip = Tk.Toplevel(self.widget)
+        self.tip.wm_overrideredirect(True)
+        self.tip.wm_geometry("+%d+%d" % (x, y))
+
+        label = Tk.Label(
+            self.tip,
+            text=self.text,
+            justify="left",
+            background="#ffffe0",
+            foreground="#000000",
+            relief="solid",
+            borderwidth=1,
+            padx=6,
+            pady=4,
+            wraplength=350
+        )
+        label.pack()
+
+    def hide(self, event=None):
+        if self.tip:
+            self.tip.destroy()
+            self.tip = None
+
 class CATUI(object):
     def __init__(self):
         # ---- Root setup ----
@@ -333,9 +375,25 @@ class CATUI(object):
 
     def _add_action_button(self, row, col, label, key):
         txt = self._decorate(label, key)
-        btn = Tk.Button(self.button_frame, text=txt, width=30, padx=6, pady=6,
-                        command=make_run_handler(self, key))
+
+        btn = Tk.Button(
+            self.button_frame,
+            text=txt,
+            width=30,
+            padx=6,
+            pady=6,
+            command=make_run_handler(self, key)
+        )
+
         btn.bind("<Button-3>", lambda e, fk=key: self.toggle_favorite(fk))
+
+        # Get description from the corresponding script
+        mod = globals().get(key)
+        description = getattr(mod, "APP_DESCRIPTION", "") if mod else ""
+
+        # Attach tooltip
+        ToolTip(btn, description)
+
         btn.grid(row=row, column=col, padx=4, pady=4, sticky="ew")
         self.all_btns.append((btn, label, key))
 

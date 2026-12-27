@@ -11,6 +11,8 @@ CAT_LABEL = "Export lyrics"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Export the vocal chart lyrics as a text file"
+
 def execute(sel):
     global instrument_var
     global form

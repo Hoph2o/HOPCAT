@@ -21,6 +21,8 @@ CAT_LABEL = "Create phrase markers"
 CAT_CATEGORY = "Vocals"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Generate vocal phrase notes"
+
 def execute(sel):
     global instrument_var
     global grid_var

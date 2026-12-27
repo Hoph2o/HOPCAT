@@ -36,6 +36,8 @@ CAT_LABEL = "General clean up"
 CAT_CATEGORY = "System & Supersets"
 CAT_ORDER = 1
 
+APP_DESCRIPTION = "Automatically fix/clean up many 5-lane things"
+
 def execute(selected):
     global beattrack_var
     global level_var
