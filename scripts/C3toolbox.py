@@ -5283,7 +5283,7 @@ def auto_generalcleanup(instruments, polish, grid, tolerance, invalidmarkers, su
                 simplify_roll('PART REAL_KEYS_M', 'm', 0)
                 simplify_roll('PART REAL_KEYS_E', 'e', 0)
         if pedal == 1 and (instrument == 'PART DRUMS' or instrument == 'PART DRUMS 2X'):
-            single_pedal('x', 20, 0)
+            single_pedal('x', 20, 1, 0)
     if odsolo == 1:
         copy_od_solo()
                 
