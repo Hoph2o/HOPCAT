@@ -894,7 +894,7 @@ def prep_tracks():
             tracks_array["PART REAL_BASS"] = i  
         elif "PART REAL_BASS_22" == trackname:
             tracks_array["PART REAL_BASS_22"] = i
-        elif "PART RHYTHM" or "RHYTHM" == trackname:
+        elif "PART RHYTHM" == trackname or "RHYTHM" == trackname:
             tracks_array["PART RHYTHM"] = i
         elif "PART GUITAR COOP" == trackname:
             tracks_array["PART GUITAR COOP"] = i          
@@ -1043,7 +1043,7 @@ def cleanup_notes(instrument, grid, level, selected):
         note = array_validobjects[x]
         duration = note[4][0]
         new_length = 8
-        if (selected and mbt(int(note[1]))[0] >= first_measure and mbt(int(note[1]))[0] <= last_measure) or selected == 0:
+        if (selected and mbt(int(note[1][0]))[0] >= first_measure and mbt(int(note[1][0]))[0] <= last_measure) or selected == 0:
             if duration < division:
                 if x+1 == len(array_validobjects):
                     new_length = correct_tqn/4
@@ -3809,7 +3809,7 @@ def check_capitalization(instrument, selected):
                     result = 1
                     check = 1
                     #If we find both, we ask the user whether to abort or proceed
-                    result = RPR_MB( "The first word in this phrase ("+event[3].decode('ascii', 'ignore')+") is not capitalized. Capitalize it?", "Lower case found", 1 )
+                    result = RPR_MB( "The first word in this phrase ("+event[3]+") is not capitalized. Capitalize it?", "Lower case found", 1 )
                     if result == 1:
                         if quotes == 0:
                             event[3] = event[3].capitalize()
@@ -3827,7 +3827,7 @@ def check_capitalization(instrument, selected):
                     result = 1
                     check = 1
                     #If we find both, we ask the user whether to abort or proceed
-                    result = RPR_MB( "A word in the middle of the phrase is capitalized ("+event[3].decode('ascii', 'ignore')+"). Make it lower case?", "Upper case found", 1 )
+                    result = RPR_MB( "A word in the middle of the phrase is capitalized ("+event[3]+"). Make it lower case?", "Upper case found", 1 )
                     if result == 1:
                         if quotes == 0:
                             event[3] = event[3].lower()
@@ -5283,7 +5283,7 @@ def auto_generalcleanup(instruments, polish, grid, tolerance, invalidmarkers, su
                 simplify_roll('PART REAL_KEYS_M', 'm', 0)
                 simplify_roll('PART REAL_KEYS_E', 'e', 0)
         if pedal == 1 and (instrument == 'PART DRUMS' or instrument == 'PART DRUMS 2X'):
-            single_pedal('x', 20, 0)
+            single_pedal('x', 20, 1, 0)
     if odsolo == 1:
         copy_od_solo()
                 

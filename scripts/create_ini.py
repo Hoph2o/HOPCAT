@@ -8,7 +8,7 @@ import re
 import traceback
 import tkinter
 from tkinter import filedialog
-from configparser import ConfigParser
+from configparser import RawConfigParser
 from tkinter import ttk
 
 sys.argv = ["Main"]  # normalize for REAPER launcher
@@ -170,7 +170,7 @@ def load_defaults_into_form(defaults_path):
     if not defaults_path or not os.path.isfile(defaults_path):
         return False
     try:
-        cfg = ConfigParser.RawConfigParser()
+        cfg = RawConfigParser()
         cfg.optionxform = str
         cfg.read(defaults_path)
 
@@ -207,7 +207,7 @@ def save_form_as_defaults(meta_dict, diffs_dict):
             try: os.makedirs(parent)
             except Exception: pass
 
-        cfg = ConfigParser.RawConfigParser()
+        cfg = RawConfigParser()
         cfg.optionxform = str
         cfg.add_section("song")
 
